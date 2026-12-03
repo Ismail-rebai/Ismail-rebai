@@ -17,7 +17,7 @@
 
 ---
 
-## `whoami`
+## `who am I`
 
 I'm **Ismail Rebai**, a Computer Science student specializing in **Big Data and Data Analytics**, with a strong focus on **Artificial Intelligence and Machine Learning**.
 
@@ -29,17 +29,7 @@ I enjoy turning ideas into practical software: from data-driven applications and
 - 👥 Active in the IEEE student branch, including leadership and technical-training activities
 - 🌱 Currently working on: **[add your current project or topic here]**
 
----
 
-## `featured_projects`
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Project name 1**](https://github.com/Ismail-rebai/REPO-1) | One line: what it does and what problem it solves. | Python, Gradio, ... |
-| [**Project name 2**](https://github.com/Ismail-rebai/REPO-2) | One line: what it does and what problem it solves. | Spring Boot, React, ... |
-| [**Project name 3**](https://github.com/Ismail-rebai/REPO-3) | One line: what it does and what problem it solves. | PyTorch, Hugging Face, ... |
-
----
 
 ## `tech_stack`
 
@@ -71,8 +61,9 @@ I enjoy turning ideas into practical software: from data-driven applications and
 ### Cloud · Tools · Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK" />
@@ -83,7 +74,7 @@ I enjoy turning ideas into practical software: from data-driven applications and
 ## `experience_and_learning`
 
 - **AI & Data Protection (internship):** Built a data-protection layer that detects and filters confidential information before it reaches external infrastructure. *[Add the stack you used and one concrete result, e.g. detection accuracy, types of data covered, or latency.]*
-- **IEEE Student Branch, ISIMS:** Contributed to student-branch activities, technical learning, and AI/ML training initiatives.
+- **IEEE SMC ISIMS SBC Chair:** Contributed to student-branch activities, technical learning, and AI/ML training initiatives.
 - **Technical Training:** Helped deliver AI, Machine Learning, and Deep Learning sessions to student audiences.
 - **Certifications:** NVIDIA training in LLM Prompt Engineering and Deep Learning/LLM application development; IBM Machine Learning with Python and RAG learning.
 
@@ -96,12 +87,10 @@ I enjoy turning ideas into practical software: from data-driven applications and
 <a href="https://github.com/Ismail-rebai">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<a href="https://www.linkedin.com/in/ismail-rebai1/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://YOUR-PORTFOLIO-URL">
-  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" />
-</a>
+
 
 <br/><br/>
 
